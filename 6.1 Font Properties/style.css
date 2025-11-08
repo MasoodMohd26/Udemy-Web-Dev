@@ -1,0 +1,18 @@
+.para-1{
+    color: coral;
+}
+.para-2{
+    font-size: 2rem;
+}
+.para-3{
+    font-weight: 900;
+}
+.para-4{
+    font-family: 'Caveat', cursive;
+}
+.para-5{
+    text-align: right;
+}
+html{
+    font-size: 30px;
+}
